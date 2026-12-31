@@ -61,14 +61,14 @@ button:focus-visible,.e:focus-visible .toque{outline:3px solid var(--claro);outl
   <svg id="polvo" aria-hidden="true"></svg>
   <header>
     <h1 class="para">Para ti</h1>
-    <p id="ayuda">Toca la estrella que late</p>
+    <p id="ayuda">Ve tocando las estrellas y lee abajo</p>
   </header>
   <svg id="mapa" viewBox="0 0 340 310" role="group" aria-label="Constelación">
     <path id="corazon"/><g id="lineas"></g><g id="puntos"></g>
   </svg>
   <div class="monte">
     <svg class="pareja" viewBox="0 0 104 72" aria-hidden="true"><use href="#dos"/></svg>
-    <p class="frase" id="frase" aria-live="polite">Este cielo es tuyo</p>
+    <p class="frase" id="frase" aria-live="polite">2026 mi año favorito por:</p>
     <button id="abrir" hidden>Leer la carta</button>
   </div>
 </main>
@@ -97,7 +97,7 @@ button:focus-visible,.e:focus-visible .toque{outline:3px solid var(--claro);outl
 
 <script>
 {
-  const D = {"nombre": "Mi Nena", "firma": "Tu Nene", "inicio": "", "estrellas": ["Por pasar de ser completamente desconocidos a querer que seas todo en mi vida", "Por que me diste la confianza de contarme de tu vida", "Por hacerme ver que todavía puedo amar y con quien compartir la vida", "Por las mejores clases de KRDIO con la mejor coach", "Por los desayunos (de señoras), comidas y cenas, con platicas interminables", "Por las desveladas también con temas interminables", "Por dormir por primera vez contigo!!!!", "Por llegar a mi vida!!!!!"], "carta": ["Para mi persona favoritaaaaa. Gracias por llegar a mi vida nena, no olvidare nunca este año, me hiciste revivir en mi cosas que pensaba que ya no tenía. Estoy enamoradisimo de ti, como claramente lo puedes observar cada día, aunque aveces nos peleemos pero ni eso a logrado que sienta menos por ti, al contrario, cada vez me enamoro más y más de ti. Sigo pensando que estoy en un sueño de como se dieron las cosas entre nosotros en tan poquisimo tiempo. Pero todo es gracias a ti porque aceptaste mi locura de conocerte y salir conmigo y platicar conmigo y desvelarte conmigo y dormiiir conmigoooooo. TE AMOOOOO Y TE AMARÉ SIEMPRE. A Diosito le pido que estemos mucho tiempo juntos así de felices (es una de las cosas que cuando fuimos a misa le pedí), que hagamos mil locuras juntos y compartir nuestras vidas mucho mucho mucho más. "]};
+  const D = {"nombre": "mi Nena", "firma": "Tu Nene", "inicio": "", "estrellas": ["Por pasar de ser completamente desconocidos a querer que seas todo en mi vida", "Por que me diste la confianza de contarme de tu vida", "Por hacerme ver que todavía puedo amar y con quien compartir la vida", "Por las mejores clases de KRDIO con la mejor coach", "Por los desayunos (de señoras), comidas y cenas, con platicas interminables", "Por las desveladas también con temas interminables", "Por dormir por primera vez contigo!!!!", "Por llegar a mi vida!!!!!"], "carta": ["Para mi persona favoritaaaaa. Gracias por llegar a mi vida nena, no olvidare nunca este año, me hiciste revivir en mi cosas que pensaba que ya no tenía. Estoy enamoradisimo de ti, como claramente lo puedes observar cada día, aunque aveces nos peleemos pero ni eso a logrado que sienta menos por ti, al contrario, cada vez me enamoro más y más de ti. Sigo pensando que estoy en un sueño de como se dieron las cosas entre nosotros en tan poquisimo tiempo. Pero todo es gracias a ti porque aceptaste mi locura de conocerte y salir conmigo y platicar conmigo y desvelarte conmigo y dormiiir conmigoooooo. TE AMOOOOO Y TE AMARÉ SIEMPRE. A Diosito le pido que estemos mucho tiempo juntos así de felices (es una de las cosas que cuando fuimos a misa le pedí), que hagamos mil locuras juntos y compartir nuestras vidas mucho mucho mucho más. "]};
   const $ = id => document.getElementById(id);
   const N = D.estrellas.length;
   const nuevo = (tipo, atr, padre) => {
