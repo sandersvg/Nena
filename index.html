@@ -266,7 +266,7 @@ button:focus-visible,.e:focus-visible .toque{outline:3px solid var(--claro);outl
   // Encuesta: arma el mensaje de WhatsApp con lo que ella eligió.
   $('encuesta').addEventListener('submit', e => e.preventDefault());
   $('encuesta').addEventListener('change', () => {
-    const r = new FormData($('encuesta')), trato = r.get('trato'), futuro = r.get('futuro');
+    const ver = n => $('encuesta').querySelector(`[name=${n}]:checked`)?.parentElement.textContent.trim(), trato = ver('trato'), futuro = ver('futuro');
     if (!trato || !futuro) return;
     $('enviar').href = 'https://wa.me/?text=' + encodeURIComponent(
       '¿Cómo me trataste en 2026? ' + trato + '\n¿Pasamos juntos el 2027? ' + futuro);
