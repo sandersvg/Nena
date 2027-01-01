@@ -63,7 +63,7 @@ button:focus-visible,.e:focus-visible .toque{outline:3px solid var(--claro);outl
   <svg id="polvo" aria-hidden="true"></svg>
   <header>
     <h1 class="para">Para ti</h1>
-    <p id="ayuda">Lee abajo y ve tocando las "estrellas"</p>
+    <p id="ayuda">Lee abajo y ve tocando las estrellas</p>
   </header>
   <svg id="mapa" viewBox="0 0 340 310" role="group" aria-label="Constelación">
     <path id="corazon"/><g id="lineas"></g><g id="puntos"></g>
@@ -215,7 +215,7 @@ button:focus-visible,.e:focus-visible .toque{outline:3px solid var(--claro);outl
     $('puntos').replaceChildren();
     $('mapa').classList.remove('completo');
     $('abrir').hidden = true;
-    $('ayuda').textContent = 'Ve tocando las estrellas y lee abajo';
+    $('ayuda').textContent = 'Lee abajo y ve tocando las estrellas';
     decir('2026 mi año favorito por');
     grupos = P.map(([x, y], i) => {
       const g = nuevo('g', {'aria-label': 'Estrella ' + (i + 1)}, $('puntos'));
